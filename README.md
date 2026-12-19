@@ -1,2 +1,2 @@
 # SQL-Server-Easy
-An elementary practice for SQL Server
+An elementary practice on SQL Server
