@@ -9,4 +9,5 @@ A beginner SQL project that answers everyday business questions for a small coff
 | `schema.sql` | Creates the tables |
 | `data.sql` | Inserts the sample data |
 | `queries.sql` | Answers 10 business questions |
+| `bestsellers_with_categories_project_edited.csv` | Additional external dataset |
  
